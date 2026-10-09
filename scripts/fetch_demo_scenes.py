@@ -7,8 +7,6 @@ import json
 import os
 import sys
 
-import rasterio
-
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from engine import s2  # noqa: E402
 
@@ -38,19 +36,30 @@ SCENES = {
 }
 
 
-def best_scene(tile, months, bbox, tries=4):
+def best_scene(tile, months, bbox, max_candidates=6):
+    """Pick the scene with the least invalid AOI pixels.
+
+    Passes cover only part of a map tile, so scenes whose data footprint misses the AOI are dropped by
+    the search. For the few that remain (least cloudy first) check the cheap scene classification layer
+    and download all bands only for the winner.
+    """
     best = None
-    for sc in s2.search(tile, months, max_cloud=30)[:tries]:
-        with rasterio.open(sc.href("SCL")) as _:
-            pass
-        refl, scl, tr, crs = s2.read_aoi(sc, bbox)
-        cc = s2.aoi_cloud_pct(scl)
-        print(f"   {sc.id} tile cloud {sc.cloud_pct:.1f}%  AOI invalid {cc:.2f}%")
-        if best is None or cc < best[0]:
-            best = (cc, sc, refl, scl, tr, crs)
-        if cc < 0.5:
+    for sc in s2.search(tile, months, max_cloud=30, bbox_ll=bbox)[:max_candidates]:
+        try:
+            invalid = s2.aoi_cloud_pct(s2.read_scl(sc, bbox))
+        except Exception as exc:        # a missing or unreadable file: try the next date
+            print(f"   {sc.id} skipped ({exc})")
+            continue
+        print(f"   {sc.id} tile cloud {sc.cloud_pct:.1f}%  AOI invalid {invalid:.2f}%")
+        if best is None or invalid < best[0]:
+            best = (invalid, sc)
+        if invalid < 0.5:
             break
-    return best
+    if best is None:
+        raise SystemExit(f"no usable scene for {tile} in {months}")
+    invalid, sc = best
+    refl, scl, tr, crs = s2.read_aoi(sc, bbox)
+    return invalid, sc, refl, scl, tr, crs
 
 
 def fetch(name, cfg):

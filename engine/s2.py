@@ -43,6 +43,7 @@ class Scene:
     cloud_pct: float          # whole tile
     baseline: str
     offset_applied: bool
+    footprint: dict | None = None      # GeoJSON polygon of the pixels that actually have data
 
     @property
     def dn_offset(self) -> int:
@@ -71,24 +72,38 @@ def _item(prefix: str) -> dict:
         return json.load(r)
 
 
-def search(tile: str, months: list[tuple[int, int]], max_cloud: float = 20.0) -> list[Scene]:
-    """Scenes for an MGRS tile in the given (year, month) list, least cloudy first."""
+def covers(footprint: dict | None, bbox_ll: tuple[float, float, float, float]) -> bool:
+    """True when the scene's data footprint contains the whole AOI (a pass covers only part of a tile)."""
+    if footprint is None:
+        return True
+    from shapely.geometry import box, shape
+    return shape(footprint).buffer(0).contains(box(*bbox_ll))
+
+
+def search(tile: str, months: list[tuple[int, int]], max_cloud: float = 20.0,
+           bbox_ll: tuple[float, float, float, float] | None = None) -> list[Scene]:
+    """Scenes for an MGRS tile in the given (year, month) list, least cloudy first.
+
+    With `bbox_ll`, only scenes whose data footprint covers the whole AOI are returned.
+    """
     zone, band, sq = tile[:2], tile[2], tile[3:]
     out = []
     for y, m in months:
         for p in _list(f"{ROOT}/{int(zone)}/{band}/{sq}/{y}/{m}/"):
             try:
-                props = _item(p)["properties"]
+                item = _item(p)
+                props = item["properties"]
             except Exception:
                 continue
             cc = float(props.get("eo:cloud_cover", 100))
-            if cc > max_cloud:
+            if cc > max_cloud or (bbox_ll and not covers(item.get("geometry"), bbox_ll)):
                 continue
             out.append(Scene(
                 id=p.rstrip("/").rsplit("/", 1)[1], prefix=p,
                 date=date.fromisoformat(props["datetime"][:10]), cloud_pct=cc,
                 baseline=props.get("s2:processing_baseline", "00.00"),
-                offset_applied=bool(props.get("earthsearch:boa_offset_applied", False))))
+                offset_applied=bool(props.get("earthsearch:boa_offset_applied", False)),
+                footprint=item.get("geometry")))
     return sorted(out, key=lambda s: s.cloud_pct)
 
 
@@ -110,7 +125,24 @@ def read_aoi(scene: Scene, bbox_ll: tuple[float, float, float, float]):
     with rasterio.open(scene.href("SCL")) as s:
         scl = s.read(1, window=from_bounds(*b, s.transform), out_shape=shape,
                      resampling=Resampling.nearest, boundless=True, fill_value=0)
+    if not np.any(layers[2] > 0):
+        raise NoDataError(f"{scene.id} has no data over this area (the pass covers only part of tile {scene.id[4:9]})")
     return np.stack(layers), scl, transform, crs
+
+
+class NoDataError(ValueError):
+    """The scene has no pixels over the AOI (a satellite pass covers only part of a map tile)."""
+
+
+def read_scl(scene: Scene, bbox_ll: tuple[float, float, float, float]) -> np.ndarray:
+    """Read only the scene classification layer for the AOI (20 m, resampled to 10 m). Cheap coverage check."""
+    with rasterio.open(scene.href("B04")) as ref:
+        b = transform_bounds("EPSG:4326", ref.crs, *bbox_ll)
+        win = from_bounds(*b, ref.transform).round_offsets().round_lengths()
+        shape = (int(win.height), int(win.width))
+    with rasterio.open(scene.href("SCL")) as s:
+        return s.read(1, window=from_bounds(*b, s.transform), out_shape=shape,
+                      resampling=Resampling.nearest, boundless=True, fill_value=0)
 
 
 def aoi_cloud_pct(scl: np.ndarray) -> float:
