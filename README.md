@@ -2,14 +2,16 @@
 
 **FUSION 2026 · GeoAI track · Problem statement GEOAI 04 · Team Slothdevs**
 
+**Live demo: [https://geoai04.onrender.com](https://geoai04.onrender.com)** (the first load can take about a minute: free hosting sleeps when idle)
+
 A **web app** that shows what actually changed on the ground between two dates: flooding, new construction, encroachment, vegetation loss. It filters out the seasonal, lighting, cloud and radar-speckle noise that makes naive comparisons useless. Every change comes back as a GIS-ready polygon with its area, a severity tier and a one-line reason, plus an **impact summary** (hectares changed, cropland and built-up land affected).
 
 > **Status (10 Oct 2026):** engine, four detector modes, radar flood mode, API and web app work end to end, are tested and are deployed.
 >
 > | | |
 > |---|---|
-> | Live site | **https://geoai04.onrender.com** (first load can take about a minute: free hosting sleeps when idle) |
-> | Live API | same address: `/health`, `/demos`, `/analyze`, `/fetch-s2` |
+> | Live site | **[https://geoai04.onrender.com](https://geoai04.onrender.com)** (first load can take about a minute: free hosting sleeps when idle) |
+> | Live API | [https://geoai04.onrender.com/health](https://geoai04.onrender.com/health) (also `/demos`, `/analyze`, `/fetch-s2`) |
 > | Demo video | **TODO: add the YouTube link** |
 > | Presentation | [`PPT/FUS_016_GEO_AI_04_SlothDev.pptx`](PPT/FUS_016_GEO_AI_04_SlothDev.pptx) |
 
