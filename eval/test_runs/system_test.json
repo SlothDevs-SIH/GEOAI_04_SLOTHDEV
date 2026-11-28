@@ -1,8 +1,8 @@
 {
  "url": "http://127.0.0.1:8010",
- "seconds": 340,
- "checks": 247,
- "passed": 247,
+ "seconds": 278,
+ "checks": 287,
+ "passed": 287,
  "failed": 0,
  "results": [
   {
@@ -85,9 +85,117 @@
   },
   {
    "group": "demos",
-   "name": "GET /demos lists 7 scenes",
+   "name": "GET /demos lists the 9 published scenes (web/public/demos/index.json)",
    "ok": true,
-   "detail": "['assam-flood-2016', 'navi-mumbai-airport', 'pune-hinjewadi', 'season-control', 'delhi-ncr', 'bengaluru', 'guwahati']"
+   "detail": "['madhya-pradesh-encroachment', 'assam-flood-2016', 'bihar-encroachment', 'navi-mumbai-airport', 'pune-hinjewadi', 'season-control', 'delhi-ncr', 'bengaluru', 'guwahati']"
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: meta.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: summary.json has counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: result polygons == summary after_filter",
+   "ok": true,
+   "detail": "47 vs 47"
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: every polygon has all required properties",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: tiers and ids are valid, ids unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: areas and confidence are in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: raw layer loads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: raw detections >= real changes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: before image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: after image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: map corners are 4 valid lon/lat points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: export changes.gpkg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: export changes.geojson",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: export report.pdf",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: export changes.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: export changes.kml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: export audit.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: slider data present and sized right",
+   "ok": true,
+   "detail": ""
   },
   {
    "group": "demos",
@@ -188,6 +296,114 @@
   {
    "group": "demos",
    "name": "assam-flood-2016: export audit.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: meta.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: summary.json has counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: result polygons == summary after_filter",
+   "ok": true,
+   "detail": "79 vs 79"
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: every polygon has all required properties",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: tiers and ids are valid, ids unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: areas and confidence are in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: raw layer loads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: raw detections >= real changes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: before image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: after image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: map corners are 4 valid lon/lat points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: export changes.gpkg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: export changes.geojson",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: export report.pdf",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: export changes.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: export changes.kml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: export audit.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: slider data present and sized right",
    "ok": true,
    "detail": ""
   },
@@ -841,49 +1057,49 @@
   },
   {
    "group": "errors",
-   "name": "GET /demos/nowhere/summary is refused (404)",
+   "name": "GET /demos/nowhere/summary is refused (400/404)",
    "ok": true,
    "detail": "404"
   },
   {
    "group": "errors",
-   "name": "GET /jobs/doesnotexist is refused (404)",
+   "name": "GET /jobs/doesnotexist is refused (400/404)",
    "ok": true,
    "detail": "404"
   },
   {
    "group": "errors",
-   "name": "GET /jobs/..%2F..%2Fetc is refused (404)",
+   "name": "GET /jobs/..%2F..%2Fetc is refused (400/404)",
    "ok": true,
    "detail": "404"
   },
   {
    "group": "errors",
-   "name": "GET /demos/navi-mumbai-airport/files/../../../../api/main.py is refused (404)",
+   "name": "GET /demos/navi-mumbai-airport/files/../../../../api/main.py is refused (400/404)",
    "ok": true,
    "detail": "404"
   },
   {
    "group": "errors",
-   "name": "GET /demos/navi-mumbai-airport/files/..%2F..%2Findex.json is refused (404)",
+   "name": "GET /demos/navi-mumbai-airport/files/..%2F..%2Findex.json is refused (400/404)",
    "ok": true,
    "detail": "404"
   },
   {
    "group": "errors",
-   "name": "GET /jobs/x/files/job.json is refused (404)",
+   "name": "GET /jobs/x/files/job.json is refused (400/404)",
    "ok": true,
    "detail": "404"
   },
   {
    "group": "errors",
-   "name": "GET /nope is refused (404)",
+   "name": "GET /nope is refused (400/404)",
    "ok": true,
    "detail": "404"
   },
   {
    "group": "errors",
-   "name": "GET /api/nope is refused (404)",
+   "name": "GET /api/nope is refused (400/404)",
    "ok": true,
    "detail": "404"
   },
@@ -1123,9 +1339,33 @@
   },
   {
    "group": "errors",
+   "name": "analyze upload with reversed dates is 400 (no job started)",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "analyze upload with same day dates is 400 (no job started)",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "analyze upload with unreadable dates is 400 (no job started)",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "radar upload with reversed dates is 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
    "name": "junk upload ends as a clear job error, not a crash",
    "ok": true,
-   "detail": "RasterioIOError: 'C:\\Soham\\college work\\fusion_hack\\GEOAI_04_SLOTHDEV\\runs\\3ddcde48596f40ad\\before.tif' not recognized as being in a supported file format."
+   "detail": "RasterioIOError: 'C:\\Soham\\college work\\fusion_hack\\GEOAI_04_SLOTHDEV\\runs\\5fb79b8f1b6b4040\\before.tif' not recognized as being in a supported file format."
   },
   {
    "group": "errors",
@@ -1357,13 +1597,13 @@
   },
   {
    "group": "load",
-   "name": "median latency under 500 ms (measured 143 ms)",
+   "name": "median latency under 500 ms (measured 135 ms)",
    "ok": true,
    "detail": ""
   },
   {
    "group": "load",
-   "name": "95th percentile under 2 s (measured 484 ms)",
+   "name": "95th percentile under 2 s (measured 439 ms)",
    "ok": true,
    "detail": ""
   },
@@ -1371,41 +1611,41 @@
    "group": "load",
    "name": "latency",
    "ok": true,
-   "detail": "p50 143 ms, p95 484 ms, max 546 ms"
+   "detail": "p50 135 ms, p95 439 ms, max 497 ms"
   },
   {
    "group": "live",
-   "name": "Delhi NCR: real archive lookup finds two usable scenes (30 s)",
+   "name": "Delhi NCR: real archive lookup finds two usable scenes (22 s)",
    "ok": true,
    "detail": "{\"bbox\":[77.31,28.5,77.39,28.57],\"size_km\":[7.82,7.74],\"before\":{\"scene\":\"S2B_43RGM_20190105_1_L2A\",\"date\":\"2019-01-05\","
   },
   {
    "group": "live",
-   "name": "Chennai: real archive lookup finds two usable scenes (21 s)",
+   "name": "Chennai: real archive lookup finds two usable scenes (15 s)",
    "ok": true,
    "detail": "{\"bbox\":[80.2,12.88,80.27,12.95],\"size_km\":[7.6,7.74],\"before\":{\"scene\":\"S2A_44PMV_20190131_0_L2A\",\"date\":\"2019-01-31\",\""
   },
   {
    "group": "live",
-   "name": "Guwahati: real archive lookup finds two usable scenes (19 s)",
+   "name": "Guwahati: real archive lookup finds two usable scenes (18 s)",
    "ok": true,
    "detail": "{\"bbox\":[91.7,26.12,91.78,26.19],\"size_km\":[7.99,7.74],\"before\":{\"scene\":\"S2A_46RCP_20190112_0_L2A\",\"date\":\"2019-01-12\","
   },
   {
    "group": "live",
-   "name": "Bengaluru: real archive lookup finds two usable scenes (21 s)",
+   "name": "Bengaluru: real archive lookup finds two usable scenes (16 s)",
    "ok": true,
    "detail": "{\"bbox\":[77.72,12.95,77.8,13.02],\"size_km\":[8.68,7.74],\"before\":{\"scene\":\"S2B_43PGQ_20190218_0_L2A\",\"date\":\"2019-02-18\","
   },
   {
    "group": "live",
-   "name": "Jaipur: real archive lookup finds two usable scenes (26 s)",
+   "name": "Jaipur: real archive lookup finds two usable scenes (22 s)",
    "ok": true,
    "detail": "{\"bbox\":[75.72,26.78,75.8,26.85],\"size_km\":[7.95,7.74],\"before\":{\"scene\":\"S2B_43REK_20190105_1_L2A\",\"date\":\"2019-01-05\","
   },
   {
    "group": "live",
-   "name": "Kochi: real archive lookup finds two usable scenes (20 s)",
+   "name": "Kochi: real archive lookup finds two usable scenes (19 s)",
    "ok": true,
    "detail": "{\"bbox\":[76.3,9.97,76.37,10.03],\"size_km\":[7.67,6.63],\"before\":{\"scene\":\"S2A_43PFM_20190203_0_L2A\",\"date\":\"2019-02-03\",\""
   },
@@ -1413,7 +1653,7 @@
    "group": "live",
    "name": "Delhi 4 km box, spectral: job accepted",
    "ok": true,
-   "detail": "{\"job_id\":\"d151f4085e574ec9\"}"
+   "detail": "{\"job_id\":\"000dde42e986429d\"}"
   },
   {
    "group": "live",
@@ -1437,7 +1677,7 @@
    "group": "live",
    "name": "Delhi 4 km box, learned: job accepted",
    "ok": true,
-   "detail": "{\"job_id\":\"4e001bb12b854c8c\"}"
+   "detail": "{\"job_id\":\"2577cf95f63e48cf\"}"
   },
   {
    "group": "live",
@@ -1461,7 +1701,7 @@
    "group": "live",
    "name": "Delhi 4 km box, hybrid: job accepted",
    "ok": true,
-   "detail": "{\"job_id\":\"6b7b89318f4f4f29\"}"
+   "detail": "{\"job_id\":\"d442d3b1e34a4ac1\"}"
   },
   {
    "group": "live",

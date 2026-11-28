@@ -1,0 +1,37 @@
+{
+ "checks": 6,
+ "passed": 6,
+ "results": [
+  {
+   "name": "no secret-shaped string in any commit of any branch",
+   "ok": true,
+   "detail": "0 matches"
+  },
+  {
+   "name": "only .env.example is tracked",
+   "ok": true,
+   "detail": "['.env.example']"
+  },
+  {
+   "name": "token values in .env.example are empty",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "outside weights and code (BIT) are not committed",
+   "ok": true,
+   "detail": "4 small project models tracked"
+  },
+  {
+   "name": "npm audit: no vulnerabilities in production dependencies",
+   "ok": true,
+   "detail": "{'info': 0, 'low': 0, 'moderate': 0, 'high': 0, 'critical': 0, 'total': 0}"
+  },
+  {
+   "name": "pip-audit: no known vulnerabilities in Python requirements",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "detail": "secrets in git history, tracked env files, committed weights, npm audit (production), pip-audit; npm audit also reports {'moderate': 1, 'critical': 2} in the test runner (dev only, not shipped)"
+}

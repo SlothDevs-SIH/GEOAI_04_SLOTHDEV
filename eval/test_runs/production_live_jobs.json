@@ -1,0 +1,10 @@
+{
+ "target": "https://geoai04.onrender.com",
+ "date": "2026-10-10",
+ "box": "Delhi NCR, about 4 x 4 km, 2019-01-20 to 2025-01-20, real Sentinel-2 archive",
+ "jobs": [
+  {"mode": "spectral", "raw": 1831, "kept": 59, "seconds": 59, "pdf_bytes": 165350, "matches_local_run": true},
+  {"mode": "hybrid", "raw": 193, "kept": 16, "seconds": 46, "pdf_bytes": 148857, "matches_local_run": true}
+ ],
+ "server_alive_afterwards": true
+}

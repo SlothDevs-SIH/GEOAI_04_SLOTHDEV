@@ -1,0 +1,1419 @@
+{
+ "url": "https://geoai04.onrender.com",
+ "seconds": 67,
+ "checks": 235,
+ "passed": 235,
+ "failed": 0,
+ "results": [
+  {
+   "group": "health",
+   "name": "GET /health returns 200 with ok=true",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "health",
+   "name": "GET /api/health returns 200 with ok=true",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "health",
+   "name": "reports spectral and radar modes",
+   "ok": true,
+   "detail": "['spectral', 'learned', 'hybrid', 'radar']"
+  },
+  {
+   "group": "health",
+   "name": "reports learned/deep availability as booleans",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "health",
+   "name": "any-area fetch is advertised",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "health",
+   "name": "API default mode is spectral",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "health",
+   "name": "GET /metrics returns the measured results",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "health",
+   "name": "GET /results returns the radar results",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "health",
+   "name": "GET / serves the web app",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "health",
+   "name": "PWA/asset /sw.js is served",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "health",
+   "name": "PWA/asset /manifest.webmanifest is served",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "health",
+   "name": "PWA/asset /architecture.png is served",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "health",
+   "name": "PWA/asset /icon-192.png is served",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "GET /demos lists the 9 published scenes (web/public/demos/index.json)",
+   "ok": true,
+   "detail": "['madhya-pradesh-encroachment', 'assam-flood-2016', 'bihar-encroachment', 'navi-mumbai-airport', 'pune-hinjewadi', 'season-control', 'delhi-ncr', 'bengaluru', 'guwahati']"
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: meta.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: summary.json has counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: result polygons == summary after_filter",
+   "ok": true,
+   "detail": "47 vs 47"
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: every polygon has all required properties",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: tiers and ids are valid, ids unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: areas and confidence are in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: raw layer loads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: raw detections >= real changes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: before image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: after image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: map corners are 4 valid lon/lat points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: export changes.gpkg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: export changes.geojson",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: export report.pdf",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: export changes.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: export changes.kml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: export audit.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "madhya-pradesh-encroachment: slider data present and sized right",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: meta.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: summary.json has counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: result polygons == summary after_filter",
+   "ok": true,
+   "detail": "37 vs 37"
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: every polygon has all required properties",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: tiers and ids are valid, ids unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: areas and confidence are in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: raw layer loads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: raw detections >= real changes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: before image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: after image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: map corners are 4 valid lon/lat points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: export changes.gpkg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: export changes.geojson",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: export report.pdf",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: export changes.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: export changes.kml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "assam-flood-2016: export audit.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: meta.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: summary.json has counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: result polygons == summary after_filter",
+   "ok": true,
+   "detail": "79 vs 79"
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: every polygon has all required properties",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: tiers and ids are valid, ids unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: areas and confidence are in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: raw layer loads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: raw detections >= real changes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: before image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: after image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: map corners are 4 valid lon/lat points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: export changes.gpkg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: export changes.geojson",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: export report.pdf",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: export changes.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: export changes.kml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: export audit.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bihar-encroachment: slider data present and sized right",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: meta.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: summary.json has counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: result polygons == summary after_filter",
+   "ok": true,
+   "detail": "265 vs 265"
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: every polygon has all required properties",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: tiers and ids are valid, ids unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: areas and confidence are in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: raw layer loads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: raw detections >= real changes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: before image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: after image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: map corners are 4 valid lon/lat points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: export changes.gpkg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: export changes.geojson",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: export report.pdf",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: export changes.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: export changes.kml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: export audit.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "navi-mumbai-airport: slider data present and sized right",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: meta.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: summary.json has counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: result polygons == summary after_filter",
+   "ok": true,
+   "detail": "475 vs 475"
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: every polygon has all required properties",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: tiers and ids are valid, ids unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: areas and confidence are in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: raw layer loads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: raw detections >= real changes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: before image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: after image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: map corners are 4 valid lon/lat points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: export changes.gpkg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: export changes.geojson",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: export report.pdf",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: export changes.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: export changes.kml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: export audit.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "pune-hinjewadi: slider data present and sized right",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: meta.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: summary.json has counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: result polygons == summary after_filter",
+   "ok": true,
+   "detail": "22 vs 22"
+  },
+  {
+   "group": "demos",
+   "name": "season-control: every polygon has all required properties",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: tiers and ids are valid, ids unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: areas and confidence are in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: raw layer loads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: raw detections >= real changes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: before image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: after image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: map corners are 4 valid lon/lat points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: export changes.gpkg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: export changes.geojson",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: export report.pdf",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: export changes.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: export changes.kml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: export audit.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "season-control: slider data present and sized right",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: meta.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: summary.json has counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: result polygons == summary after_filter",
+   "ok": true,
+   "detail": "290 vs 290"
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: every polygon has all required properties",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: tiers and ids are valid, ids unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: areas and confidence are in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: raw layer loads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: raw detections >= real changes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: before image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: after image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: map corners are 4 valid lon/lat points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: export changes.gpkg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: export changes.geojson",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: export report.pdf",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: export changes.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: export changes.kml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: export audit.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "delhi-ncr: slider data present and sized right",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: meta.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: summary.json has counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: result polygons == summary after_filter",
+   "ok": true,
+   "detail": "272 vs 272"
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: every polygon has all required properties",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: tiers and ids are valid, ids unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: areas and confidence are in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: raw layer loads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: raw detections >= real changes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: before image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: after image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: map corners are 4 valid lon/lat points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: export changes.gpkg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: export changes.geojson",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: export report.pdf",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: export changes.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: export changes.kml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: export audit.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "bengaluru: slider data present and sized right",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: meta.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: summary.json has counts",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: result polygons == summary after_filter",
+   "ok": true,
+   "detail": "51 vs 51"
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: every polygon has all required properties",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: tiers and ids are valid, ids unique",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: areas and confidence are in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: raw layer loads",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: raw detections >= real changes",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: before image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: after image is webp",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: map corners are 4 valid lon/lat points",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: export changes.gpkg",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: export changes.geojson",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: export report.pdf",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: export changes.csv",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: export changes.kml",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: export audit.json",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "demos",
+   "name": "guwahati: slider data present and sized right",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "errors",
+   "name": "GET /demos/nowhere/summary is refused (400/404)",
+   "ok": true,
+   "detail": "404"
+  },
+  {
+   "group": "errors",
+   "name": "GET /jobs/doesnotexist is refused (400/404)",
+   "ok": true,
+   "detail": "404"
+  },
+  {
+   "group": "errors",
+   "name": "GET /jobs/..%2F..%2Fetc is refused (400/404)",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "GET /demos/navi-mumbai-airport/files/../../../../api/main.py is refused (400/404)",
+   "ok": true,
+   "detail": "404"
+  },
+  {
+   "group": "errors",
+   "name": "GET /demos/navi-mumbai-airport/files/..%2F..%2Findex.json is refused (400/404)",
+   "ok": true,
+   "detail": "404"
+  },
+  {
+   "group": "errors",
+   "name": "GET /jobs/x/files/job.json is refused (400/404)",
+   "ok": true,
+   "detail": "404"
+  },
+  {
+   "group": "errors",
+   "name": "GET /nope is refused (400/404)",
+   "ok": true,
+   "detail": "404"
+  },
+  {
+   "group": "errors",
+   "name": "GET /api/nope is refused (400/404)",
+   "ok": true,
+   "detail": "404"
+  },
+  {
+   "group": "errors",
+   "name": "preview side must be before/after",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2: huge box -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2/preview: huge box -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2: reversed box -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2/preview: reversed box -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2: tiny box -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2/preview: tiny box -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2: NaN-ish box -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2/preview: NaN-ish box -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2: box outside the world -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2/preview: box outside the world -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2: bad date -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2/preview: bad date -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2: future date -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2/preview: future date -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2: dates reversed -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2/preview: dates reversed -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2: date before Sentinel-2 L2A -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2/preview: date before Sentinel-2 L2A -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2: bad preset -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2/preview: bad preset -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2: bad mode -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2/preview: bad mode -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2: deep mode for an area -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2/preview: deep mode for an area -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2: window too big -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2/preview: window too big -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2: composite 9 -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2/preview: composite 9 -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2: persistence 1 -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2/preview: persistence 1 -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2: persistence with flood -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "/fetch-s2/preview: persistence with flood -> 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "invalid JSON body is rejected (422)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "errors",
+   "name": "missing body is rejected (422)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "errors",
+   "name": "GET on a POST-only route is refused (404/405)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "errors",
+   "name": "DELETE on a read-only route is refused (404/405)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "errors",
+   "name": "analyze with no files is 400",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "errors",
+   "name": "analyze with a bad preset is 400",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "errors",
+   "name": "analyze upload with reversed dates is 400 (no job started)",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "analyze upload with same day dates is 400 (no job started)",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "analyze upload with unreadable dates is 400 (no job started)",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "radar upload with reversed dates is 400",
+   "ok": true,
+   "detail": "400"
+  },
+  {
+   "group": "errors",
+   "name": "junk upload ends as a clear job error, not a crash",
+   "ok": true,
+   "detail": "RasterioIOError: '/tmp/runs/2cc8b846044f41f1/before.tif' not recognized as being in a supported file format."
+  },
+  {
+   "group": "errors",
+   "name": "the error does not leak server paths or a stack trace",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "errors",
+   "name": "review of an unfinished job is refused",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "errors",
+   "name": "a 5,000 character job id is refused cleanly",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "errors",
+   "name": "a null byte in a path is refused",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "cors",
+   "name": "preflight from another origin succeeds",
+   "ok": true,
+   "detail": "200"
+  },
+  {
+   "group": "cors",
+   "name": "preflight allows the origin",
+   "ok": true,
+   "detail": "*"
+  },
+  {
+   "group": "cors",
+   "name": "normal responses carry the CORS header",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "group": "cors",
+   "name": "responses are compressed when asked",
+   "ok": true,
+   "detail": ""
+  }
+ ]
+}
