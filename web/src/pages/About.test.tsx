@@ -34,7 +34,7 @@ describe("About: tech stack", () => {
     expect(screen.getByTestId("architecture-diagram")).toHaveAttribute("alt", expect.stringContaining("System architecture"));
   });
 
-  it("reports the verified integration as Used now, with honest qualifiers, and hosting as Planned", () => {
+  it("reports the verified integration as Used now, with honest qualifiers, and hosting as the live Render service", () => {
     renderAbout();
     const deep = rowOf("Deep learning");
     expect(deep).toHaveTextContent("Used now");
@@ -45,8 +45,8 @@ describe("About: tech stack", () => {
     expect(hires).toHaveTextContent("not in the default container");     // the qualifier must stay next to the status
     expect(rowOf("Detector registry")).toHaveTextContent("Used now");
     expect(rowOf("Offline PWA")).toHaveTextContent("Used now");
-    expect(rowOf("Hosting")).toHaveTextContent("Planned");
-    expect(rowOf("Hosting")).not.toHaveTextContent("Used now");
+    expect(rowOf("Hosting")).toHaveTextContent("Used now");
+    expect(rowOf("Hosting")).toHaveTextContent("Render");
     expect(rowOf("Web app")).toHaveTextContent("Used now");
   });
 
@@ -130,5 +130,19 @@ describe("About: data, licences and limits", () => {
     expect(limits).toHaveTextContent("bare soil");
     expect(limits).toHaveTextContent("open water from one date");
     expect(limits).toHaveTextContent("2016");
+  });
+});
+
+describe("About: how we tested it", () => {
+  it("shows the total from the saved test runs, every suite, the defects found and what was not tested", async () => {
+    const summary = (await import("../data/testSummary.json")).default;
+    renderAbout();
+    const card = screen.getByTestId("testing");
+    expect(screen.getByTestId("testing-total")).toHaveTextContent(`${summary.total_distinct.toLocaleString("en-IN")} automated tests and checks`);
+    expect(summary.total_distinct).toBeGreaterThan(300);
+    for (const row of summary.rows) expect(card).toHaveTextContent(row.group);
+    expect(screen.getByTestId("testing-defects")).toHaveTextContent(`${summary.defects.length} defects`);
+    expect(screen.getByTestId("testing-not-tested")).toHaveTextContent("What we did not test");
+    expect(within(card).getByRole("link", { name: /Full test report/ })).toHaveAttribute("href", expect.stringContaining("docs/TEST_REPORT.md"));
   });
 });

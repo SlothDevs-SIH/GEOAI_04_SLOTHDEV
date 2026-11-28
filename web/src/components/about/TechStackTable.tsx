@@ -16,9 +16,9 @@ export const STACK: StackRow[] = [
   ["Radar flood mode", "Sentinel-1 (VV/VH), event threshold + region growing, evaluated on Sen1Floods11", "Used now"],
   ["Deep learning", "PyTorch Siamese U-Net trained on OSCD (F1 0.54 on 10 held-out locations, see Accuracy), exported to ONNX and served with ONNX Runtime in the live API as the Learned and Hybrid detector modes (the rule-based Spectral mode stays the default)", "Used now"],
   ["High-res mode", "BIT Siamese transformer for 0.5 m RGB imagery, reproduced on the full LEVIR-CD test split (F1 0.90, see Accuracy); runs when the server has PyTorch and the downloaded checkpoint (not in the default container)", "Used now"],
-  ["Offline PWA", "Workbox service worker; the site and the demo scenes (about 23 MB) are cached after one visit, so the demo opens with no network", "Used now"],
+  ["Offline PWA", "Workbox service worker; the site and the demo scenes (about 39 MB today) are cached after one visit, so the demo opens with no network. Loading scenes only when opened is planned", "Used now"],
   ["Data", "Sentinel-2 L2A, Sentinel-1, ESA WorldCover, JRC water, OpenStreetMap, OSCD, LEVIR-CD, Sen1Floods11", "Used now"],
-  ["Hosting", "Vercel (site), a Hugging Face Space or Render (API)", "Planned"],
+  ["Hosting", "Render: one Docker service serves the site and the API, deployed from the main branch. Vercel (vercel.json) and a Hugging Face Space are configured as alternatives", "Used now"],
 ];
 
 export default function TechStackTable({ rows = STACK }: { rows?: StackRow[] }) {

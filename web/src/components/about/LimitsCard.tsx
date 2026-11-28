@@ -10,6 +10,7 @@ export const LIMITS: string[] = [
   "Optical images cannot see through cloud: clouded areas are removed, not analysed. Radar covers floods under cloud.",
   "Radar flood mapping shows open water from one date, so it cannot tell a flood from a permanent river unless a reference date is used; flooded crops and streets can look bright and may be missed. The Assam demo is a single event, the 2016 flood.",
   "Cropland comes from WorldCover 2021; when the before image is older, it is shown as an upper bound.",
+  "Each analysis compares two dates. A site that has only just started shows as a small (Low) change and could grow into a Medium or Critical one later. Low changes are never hidden. Repeat scans on Sentinel-2's roughly 5-day revisit, compared with the previous scan, would show the growth; that repeat-and-compare step is designed but not built yet.",
 ];
 
 /** A4 §5 LimitsCard. */

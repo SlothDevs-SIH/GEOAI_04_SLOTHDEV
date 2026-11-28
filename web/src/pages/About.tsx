@@ -2,6 +2,7 @@ import ArchitectureImage from "../components/about/ArchitectureImage";
 import DataLicencesCard from "../components/about/DataLicencesCard";
 import LimitsCard from "../components/about/LimitsCard";
 import StepCard from "../components/about/StepCard";
+import TestingCard from "../components/about/TestingCard";
 import TechStackTable from "../components/about/TechStackTable";
 
 const STEPS: [string, string][] = [
@@ -21,6 +22,7 @@ export default function About() {
       <TechStackTable />
       <ArchitectureImage />
       <DataLicencesCard />
+      <TestingCard />
       <LimitsCard />
     </div>
   );
