@@ -1,6 +1,6 @@
 """Black-box system test of a RUNNING server (the API and the site it serves).
 
-python scripts/system_test.py http://127.0.0.1:8010 [--live] [--out eval/test_runs/system_test.json]
+python scripts/system_test.py http://127.0.0.1:8010 [--live] [--groups health,demos,errors,cors] [--out eval/test_runs/system_test.json]
 
 Every check is a real HTTP request. Groups:
   health      the service reports itself honestly (models, modes)
@@ -92,7 +92,10 @@ def group_health(c):
 def group_demos(c):
     idx = c.get("/demos").json()
     ids = [e["id"] for e in idx]
-    check("demos", "GET /demos lists 7 scenes", len(ids) == 7, ids)
+    with open(os.path.join(ROOT, "web", "public", "demos", "index.json"), encoding="utf-8") as f:
+        published = [e["id"] for e in json.load(f)]
+    check("demos", f"GET /demos lists the {len(published)} published scenes (web/public/demos/index.json)",
+          ids and sorted(ids) == sorted(published), ids)
     for sid in ids:
         base = f"/demos/{sid}/files"
         meta = c.get(f"{base}/meta.json")
@@ -130,7 +133,8 @@ def group_demos(c):
 def group_errors(c):
     for p in ("/demos/nowhere/summary", "/jobs/doesnotexist", "/jobs/..%2F..%2Fetc", "/demos/navi-mumbai-airport/files/../../../../api/main.py",
               "/demos/navi-mumbai-airport/files/..%2F..%2Findex.json", "/jobs/x/files/job.json", "/nope", "/api/nope"):
-        check("errors", f"GET {p} is refused (404)", c.get(p).status_code == 404, c.get(p).status_code)
+        code = c.get(p).status_code       # a hosting proxy may answer 400 for an encoded slash before the app sees it; both are a refusal
+        check("errors", f"GET {p} is refused (400/404)", code in (400, 404), code)
     check("errors", "preview side must be before/after", c.get("/demos/navi-mumbai-airport/preview/side").status_code == 400)
     body = {"bbox": [77.1, 28.5, 77.17, 28.56], "before_date": "2024-11-01", "after_date": "2025-01-10"}
     for name, change, code in (("huge box", {"bbox": [77, 28, 78, 29]}, 400), ("reversed box", {"bbox": [77.2, 28.5, 77.1, 28.6]}, 400),
@@ -303,12 +307,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("url")
     ap.add_argument("--live", action="store_true")
+    ap.add_argument("--groups", help="comma list of groups to run (default: all). Use health,demos,errors,cors for a read-only run against a deployed site")
     ap.add_argument("--out", default=os.path.join(ROOT, "eval", "test_runs", "system_test.json"))
     a = ap.parse_args()
     c = httpx.Client(base_url=a.url, timeout=120, follow_redirects=False)
     t0 = time.time()
     groups = [("health", group_health), ("demos", group_demos), ("errors", group_errors), ("cors", group_cors), ("radar", group_radar),
               ("uploads", group_uploads), ("load", group_load)] + ([("live", group_live)] if a.live else [])
+    if a.groups:
+        want = set(a.groups.split(","))
+        groups = [(n, f) for n, f in groups if n in want]
     for name, fn in groups:
         n0 = len(RESULTS)
         t = time.time()
